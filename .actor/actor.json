@@ -1,0 +1,12 @@
+{
+    "actorSpecification": 1,
+    "name": "business-for-sale-scraper",
+    "title": "Business For Sale Data Scraper",
+    "description": "Data extraction tool to extract data from businesses for sale: business title, description, pricing, location, listing URL and images.",
+    "version": "1.0",
+    "meta": {
+        "templateId": "js-crawlee-playwright-chrome"
+    },
+    "input": "./input_schema.json",
+    "dockerfile": "../Dockerfile"
+}
